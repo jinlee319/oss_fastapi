@@ -16,5 +16,11 @@
     "year": "2026",
     "semester": "2",
     "grade": "A+"
+  },
+  {
+    "course_name": "운영체제",
+    "year": "2025",
+    "semester": "2",
+    "grade": "A0"
   }
 ]
